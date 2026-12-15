@@ -1,0 +1,59 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,assigned_team,priority,reason
+L0003,Kabir,Silva,kabir.silva@cedar-studio-2.example.com,+91 9820099059,Cedar Studio 2,25.0,Manufacturing,Germany,Webinar,New,2026-06-29,k.dsouza,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0009,Nina,Mehta,nina.mehta@nova-works-10.example.com,,Nova Works 10,150.0,Software,india,Webinar,Qualified,2026-08-29,s.ali,119.0,MQL,Inside Sales,Medium,High activity score (119.0)
+L0012,Maya,Singh,maya.singh@summit-health-84.example.com,+91 9814164775,Summit Health 84,12.0,Healthcare,india,Paid Search,Qualified,2026-09-28,,103.0,MQL,Inside Sales,Medium,High activity score (103.0)
+L0016,Ethan,Müller,ethan.muller@north-studio-98.example.com,,North Studio 98,40.0,Manufacturing,UAE,Referral,Qualified,2026-09-12,k.dsouza,109.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,(957) 555-2625,Nova Mobility 80,12.0,Financial Services,IN,Webinar,Qualified,2026-08-07,k.dsouza,117.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0023,Maya,Khan,maya.khan@pioneer-mobility-43.example.com,12345,Pioneer Mobility 43,,Healthcare,United Kingdom,Outbound,New,2026-05-03,k.dsouza,103.0,MQL,Inside Sales,Medium,High activity score (103.0)
+L0026,Dev,Iyer,dev.iyer@nova-logistics-85.example.com,12345,Nova Logistics 85,400.0,Financial Services,United States,Trade Show,New,2026-07-19,k.dsouza,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0033,Isha,Rossi,isha.rossi@nova-finance-45.example.com,+91 9834347841,Nova Finance 45,12.0,Education,India,Website,Qualified,2026-03-30,,103.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0036,Noah,Mehta,noah.mehta@north-labs-33.example.com,+91 9833286644,North Labs 33,80.0,Education,UK,Paid Search,Qualified,2026-03-28,,123.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0048,Zara,Garcia,zara.garcia@summit-labs-31.example.com,12345,Summit Labs 31,650.0,Manufacturing,india,Trade Show,Working,2026-09-25,a.rao,55.0,MQL,Inside Sales,Medium,High activity score (55.0)
+L0050,Ethan,Müller,ethan.muller@zen-labs-41.example.com,,Zen Labs 41,250.0,Software,US,Webinar,Working,2026-06-20,a.rao,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0051,Zara,Brown,zara.brown@zen-finance-7.example.com,,Zen Finance 7,12.0,Software,United Kingdom,Webinar,Working,2026-08-11,,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0053,Arjun,Silva,arjun.silva@orbit-mobility-39.example.com,+91 9812232974,Orbit Mobility 39,650.0,Manufacturing,USA,Outbound,Working,2026-05-09,a.rao,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,40.0,Retail,US,Paid Search,Lost,2026-02-18,s.ali,62.0,MQL,Inside Sales,Medium,High activity score (62.0)
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,1200.0,Financial Services,Germany,Outbound,Qualified,2026-10-17,,109.0,MQL,Inside Sales,Medium,High activity score (109.0)
+L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,+91 9828687800,Zen Foods 22,3000.0,Manufacturing,USA,Trade Show,Working,2026-06-02,k.dsouza,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0081,Omar,Iyer,omar.iyer@apex-studio-74.example.com,+91 9885986307,Apex Studio 74,,Education,UK,Website,Qualified,2026-09-06,k.dsouza,163.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0082,Zara,Kapoor,zara.kapoor@orbit-logistics-2.example.com,12345,Orbit Logistics 2,250.0,Retail,IN,Partner,Working,2026-09-21,a.rao,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0088,Arjun,Patel,arjun.patel@cedar-health-60.example.com,12345,Cedar Health 60,,Healthcare,USA,Trade Show,Qualified,2026-08-11,,119.0,MQL,Inside Sales,Medium,High activity score (119.0)
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,(985) 555-4813,Nova Logistics 61,1200.0,Education,United States,Referral,Qualified,2026-10-13,k.dsouza,123.0,MQL,Inside Sales,Medium,High activity score (123.0)
+L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,+91 9843486016,Bright Retail 26,12.0,Education,United States,Referral,Qualified,2026-07-05,s.ali,123.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0105,Nina,Khan,nina.khan@bright-mobility-2.example.com,,Bright Mobility 2,80.0,Retail,US,Paid Search,Working,2026-08-14,k.dsouza,55.0,MQL,Inside Sales,Medium,High activity score (55.0)
+L0108,Isha,Müller,isha.muller@blue-logistics-58.example.com,(979) 555-3762,Blue Logistics 58,150.0,Software,india,Trade Show,Qualified,2026-07-08,,113.0,MQL,Inside Sales,Medium,High activity score (113.0)
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,12345,Nova Works 94,1200.0,Healthcare,US,Paid Search,Qualified,2026-07-28,k.dsouza,103.0,MQL,Inside Sales,Medium,High activity score (103.0)
+L0113,Hana,Lee,hana.lee@apex-mobility-4.example.com,12345,Apex Mobility 4,40.0,Software,USA,Partner,Qualified,2026-08-08,a.rao,119.0,MQL,Inside Sales,Medium,High activity score (119.0)
+L0122,Olivia,Silva,olivia.silva@blue-health-27.example.com,12345,Blue Health 27,80.0,Software,india,Website,Qualified,2026-06-12,,107.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0124,Chloe,Brown,chloe.brown@cedar-studio-19.example.com,(426) 555-5140,Cedar Studio 19,40.0,Education,UAE,Outbound,Qualified,2026-09-24,,107.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0131,Emma,Khan,emma.khan@zen-health-23.example.com,+91 9892510102,Zen Health 23,650.0,Education,india,Trade Show,Working,2026-06-01,a.rao,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0136,Kabir,Lee,kabir.lee@zen-works-99.example.com,+91 9855588495,Zen Works 99,80.0,Financial Services,IN,Paid Search,Qualified,2026-09-01,,119.0,MQL,Inside Sales,Medium,High activity score (119.0)
+L0141,Emma,Fox,emma.fox@zen-foods-10.example.com,,Zen Foods 10,25.0,Financial Services,USA,Trade Show,Qualified,2026-07-18,m.chen,111.0,MQL,Inside Sales,Medium,High activity score (111.0)
+L0145,Noah,Das,noah.das@blue-retail-12.example.com,,Blue Retail 12,40.0,Retail,US,Paid Search,Qualified,2026-10-19,m.chen,101.0,MQL,Inside Sales,Medium,High activity score (101.0)
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,+91 9822799546,Bright Works 89,3000.0,Manufacturing,United Kingdom,Website,Qualified,2026-10-13,m.chen,113.0,MQL,Inside Sales,Medium,High activity score (113.0)
+L0154,Rohan,Das,rohan.das@zen-mobility-65.example.com,12345,Zen Mobility 65,25.0,Financial Services,IN,Paid Search,Qualified,2026-10-15,,111.0,MQL,Inside Sales,Medium,High activity score (111.0)
+L0157,Omar,Brown,omar.brown@pioneer-retail-27.example.com,12345,Pioneer Retail 27,1200.0,Healthcare,India,Paid Search,New,2026-05-21,,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0158,Omar,Walker,omar.walker@zen-studio-12.example.com,+91 9836692577,Zen Studio 12,,Manufacturing,USA,Referral,Qualified,2026-06-04,s.ali,119.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0166,Olivia,Rossi,olivia.rossi@zen-studio-27.example.com,,Zen Studio 27,,Software,UAE,Outbound,New,2026-08-26,m.chen,50.0,MQL,Inside Sales,Medium,High activity score (50.0)
+L0173,Maya,Das,maya.das@cedar-studio-15.example.com,,Cedar Studio 15,12.0,Software,IN,Trade Show,Qualified,2026-08-09,a.rao,121.0,MQL,Inside Sales,Medium,High activity score (121.0)
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,12345,Cedar Finance 12,3000.0,Financial Services,India,Referral,Qualified,2026-10-14,a.rao,121.0,MQL,Inside Sales,Medium,High activity score (121.0)
+L0179,Emma,Khan,emma.khan@nova-labs-18.example.com,(863) 555-1257,Nova Labs 18,12.0,Retail,United Kingdom,Webinar,Qualified,2026-10-06,k.dsouza,123.0,MQL,Inside Sales,Medium,High activity score (123.0)
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,+91 9859469782,Blue Logistics 73,650.0,Education,Germany,Outbound,Qualified,2026-08-17,s.ali,117.0,MQL,Inside Sales,Medium,High activity score (117.0)
+L0185,Liam,Rossi,liam.rossi@blue-foods-50.example.com,(464) 555-5336,Blue Foods 50,250.0,Retail,United States,Trade Show,Qualified,2026-07-19,k.dsouza,125.0,MQL,Inside Sales,Medium,High activity score (125.0)
+L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,+91 9874174787,Zen Logistics 66,650.0,Software,United Kingdom,Partner,Working,2026-06-16,a.rao,53.0,MQL,Inside Sales,Medium,High activity score (53.0)
+L0189,Isha,Singh,isha.singh@pioneer-labs-57.example.com,+91 9888112812,Pioneer Labs 57,80.0,Education,UAE,Paid Search,New,2026-10-22,a.rao,52.0,MQL,Inside Sales,Medium,High activity score (52.0)
+L0190,Nina,Khan,nina.khan@summit-labs-82.example.com,(661) 555-7750,Summit Labs 82,150.0,Manufacturing,India,Trade Show,Qualified,2026-09-11,,107.0,MQL,Inside Sales,Medium,High activity score (107.0)
+L0191,Zara,Das,zara.das@summit-systems-7.example.com,12345,Summit Systems 7,80.0,Education,India,Website,Qualified,2026-07-26,m.chen,103.0,MQL,Inside Sales,Medium,High activity score (103.0)
+L0192,Zara,Garcia,zara.garcia@apex-retail-13.example.com,(404) 555-7152,Apex Retail 13,80.0,Manufacturing,UK,Website,New,2026-06-28,k.dsouza,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,12345,Orbit Systems 21,650.0,Healthcare,United Kingdom,Webinar,Qualified,2026-07-25,,107.0,MQL,Inside Sales,Medium,High activity score (107.0)
+L0205,Arjun,Smith,arjun.smith@pioneer-retail-99.example.com,,Pioneer Retail 99,40.0,Education,USA,Referral,Qualified,2026-07-27,a.rao,171.0,MQL,Inside Sales,Medium,High activity score (171.0)
+L0207,Zara,Khan,zara.khan@bright-retail-40.example.com,12345,Bright Retail 40,40.0,Software,IN,Website,Qualified,2026-06-26,s.ali,99.0,MQL,Inside Sales,Medium,High activity score (99.0)
+L0209,Ethan,Iyer,ethan.iyer@bright-studio-1.example.com,,Bright Studio 1,25.0,Healthcare,UK,Partner,Working,2026-09-20,k.dsouza,55.0,MQL,Inside Sales,Medium,High activity score (55.0)
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,+91 9834064874,North Works 87,250.0,Manufacturing,IN,Website,Disqualified,2026-05-27,s.ali,52.0,MQL,Inside Sales,Medium,High activity score (52.0)
+L0211,Dev,Roy,dev.roy@nova-foods-46.example.com,12345,Nova Foods 46,650.0,Healthcare,UK,Website,Working,2026-09-16,m.chen,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0213,Rohan,Fox,rohan.fox@apex-systems-42.example.com,(804) 555-1739,Apex Systems 42,12.0,Financial Services,UAE,Website,Qualified,2026-08-01,s.ali,103.0,MQL,Inside Sales,Medium,High activity score (103.0)
+L0214,Emma,Rossi,emma.rossi@blue-works-76.example.com,,Blue Works 76,12.0,Retail,IN,Partner,Qualified,2026-09-05,m.chen,111.0,MQL,Inside Sales,Medium,High activity score (111.0)
+L0220,Emma,Müller,emma.muller@cedar-health-21.example.com,12345,Cedar Health 21,150.0,Manufacturing,US,Paid Search,New,2026-10-10,a.rao,51.0,MQL,Inside Sales,Medium,High activity score (51.0)
+L0222,Noah,Smith,noah.smith@apex-labs-73.example.com,12345,Apex Labs 73,25.0,Retail,UK,Website,Qualified,2026-08-11,,99.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline
+L0227,Dev,Khan,dev.khan@summit-logistics-83.example.com,12345,Summit Logistics 83,150.0,Financial Services,india,Webinar,Qualified,2026-07-17,a.rao,99.0,MQL,Inside Sales,Medium,High activity score (99.0)
+L0239,Dev,Patel,dev.patel@pioneer-systems-54.example.com,,Pioneer Systems 54,,Financial Services,Germany,Trade Show,Qualified,2026-08-31,,113.0,Commercial SQL,Inside Sales,High,Commercial Opportunity in sales pipeline

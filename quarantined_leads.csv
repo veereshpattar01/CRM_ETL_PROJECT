@@ -1,0 +1,9 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,reason
+L8000,Anon,Visitor0,,,,,,,Website,New,2026-11-09,,Invalid or missing email / lead_id
+L8001,Anon,Visitor1,,,,,,,Website,New,2026-10-31,,Invalid or missing email / lead_id
+L8002,Anon,Visitor2,,,,,,,Website,New,2026-11-04,,Invalid or missing email / lead_id
+L8003,Anon,Visitor3,,,,,,,Website,New,2026-11-02,,Invalid or missing email / lead_id
+L8004,Anon,Visitor4,,,,,,,Website,New,2026-10-28,,Invalid or missing email / lead_id
+L8500,Bad,Email0,john.doe@@mail.com,,Test Co,10.0,Retail,India,Trade Show,New,2026-09-26,,Invalid or missing email / lead_id
+L8501,Bad,Email1,no-at-sign.com,,Test Co,10.0,Retail,India,Trade Show,New,2026-10-22,,Invalid or missing email / lead_id
+L8502,Bad,Email2,a@b,,Test Co,10.0,Retail,India,Trade Show,New,2026-10-16,,Invalid or missing email / lead_id
